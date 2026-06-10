@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+.env
+Utilities/
+*.pem
+*.b64
+*.pyc
+.idea/

@@ -1,0 +1,12 @@
+services:
+  license-reporter:
+    build: .
+    container_name: Rapport_licences
+    # If your script needs to connect to a SQL server,
+    # add your connection details here
+    environment:
+      - DB_HOST=your_db_host
+      - DB_NAME=your_db_name
+      - DB_PASSWORD=${DB_PASSWORD} # Pulls from a local .env file
+    # This ensures the container removes itself after finishing the report
+    # if you run it with 'docker compose run'
