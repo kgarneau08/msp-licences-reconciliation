@@ -6,3 +6,4 @@ Utilities/
 *.b64
 *.pyc
 .idea/
+.claude/
