@@ -6,7 +6,7 @@ An automated license reconciliation pipeline built for a managed service provide
 
 ## The Problem
 
-The billing team reconciled client licenses manually: log into each vendor portal, pull the numbers, compare against a legacy PSA, chase down discrepancies. Across four vendors and dozens of clients, this was slow and error-prone — wrong counts meant overbilling or underbilling real customers.
+The billing team reconciled client licenses manually: log into each vendor portal, pull the numbers, compare against a legacy PSA, chase down discrepancies. Across four vendors and dozens of clients, this was slow and error-prone.
 
 This project automates the full pipeline: pull data from every vendor API, store daily snapshots in a cloud database, and generate a formatted Power BI report as a PDF.
 
